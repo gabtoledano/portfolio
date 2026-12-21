@@ -24,7 +24,6 @@ const step = (index: number) => ({ "--step": index }) as CSSProperties;
 export default function Hero() {
   return (
     <section className={styles.hero} aria-label="Présentation">
-      <div className={styles.aura} aria-hidden="true" />
 
       <div className={styles.inner}>
         <div className={styles.content}>

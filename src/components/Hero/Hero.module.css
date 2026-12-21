@@ -7,23 +7,6 @@
   overflow: hidden;
 }
 
-/* Halo décoratif derrière le contenu — purement CSS, aucun nœud animé en JS. */
-.aura {
-  position: absolute;
-  top: -20%;
-  right: -10%;
-  width: min(48rem, 90vw);
-  aspect-ratio: 1;
-  pointer-events: none;
-  background: radial-gradient(
-    circle,
-    color-mix(in oklab, var(--color-primary) 22%, transparent),
-    transparent 62%
-  );
-  filter: blur(40px);
-  animation: drift 18s ease-in-out infinite alternate;
-}
-
 .inner {
   composes: container from "../../styles/shared.module.css";
   display: grid;
@@ -246,15 +229,6 @@
   }
 }
 
-@keyframes drift {
-  from {
-    transform: translate(0, 0) scale(1);
-  }
-  to {
-    transform: translate(-3rem, 2rem) scale(1.12);
-  }
-}
-
 @media (max-width: 900px) {
   .inner {
     grid-template-columns: minmax(0, 1fr);
@@ -277,7 +251,6 @@
     animation: none;
   }
 
-  .aura,
   .scrollDown,
   .pulse::after {
     animation: none;

@@ -6,7 +6,6 @@
   background: var(--color-bg-elevated);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-glow);
 }
 
 /* ------------------------------- En-tête -------------------------------- */
@@ -239,6 +238,11 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
   gap: 1rem;
+}
+
+/* Le halo des fenêtres de code est réservé à celle du hero. */
+.codeGrid > div {
+  box-shadow: none;
 }
 
 
