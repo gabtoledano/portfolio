@@ -17,7 +17,7 @@ export interface Project {
 
 /**
  * Dérivé du tableau plutôt que retapé à la main : ajouter une catégorie dans
- * `PROJECT_TAGS` suffit, le typage et les filtres suivent.
+ * `PROJECT_TAGS` suffit, le typage suit.
  */
 export const PROJECT_TAGS = [
   "Full Stack",
@@ -27,9 +27,6 @@ export const PROJECT_TAGS = [
 ] as const;
 
 export type ProjectTag = (typeof PROJECT_TAGS)[number];
-
-/** `"Tous"` est l'état par défaut du filtre, il n'est porté par aucun projet. */
-export type ProjectFilter = ProjectTag | "Tous";
 
 export interface SkillCategory {
   id: number;
