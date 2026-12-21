@@ -8,7 +8,6 @@ import type { Command } from "@/types";
 import {
   IconArrowRight,
   IconCopy,
-  IconFile,
   IconFolder,
   IconGithub,
   IconLinkedin,
@@ -74,15 +73,6 @@ export function useCommands(): Command[] {
     }));
 
     const actions: Command[] = [
-      {
-        id: "action-cv",
-        label: "Télécharger mon CV",
-        group: "Actions",
-        icon: <IconFile size={16} />,
-        hint: "PDF",
-        keywords: ["cv", "resume", "pdf"],
-        perform: () => openExternal(site.cvUrl),
-      },
       {
         id: "action-copy-email",
         label: "Copier mon adresse e-mail",

@@ -129,8 +129,7 @@
   gap: 0.75rem;
 }
 
-.primary,
-.secondary {
+.primary {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -162,18 +161,6 @@
 
 .primary:hover svg {
   transform: translateX(3px);
-}
-
-.secondary {
-  background: transparent;
-  border-color: var(--color-border);
-  color: var(--color-text);
-  font-weight: 500;
-}
-
-.secondary:hover {
-  border-color: var(--color-border-strong);
-  transform: translateY(-2px);
 }
 
 .socials {

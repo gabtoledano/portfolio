@@ -6,7 +6,6 @@ import CodeWindow from "@/components/ui/CodeWindow";
 import {
   IconArrowDown,
   IconArrowRight,
-  IconFile,
   IconGithub,
   IconLinkedin,
   IconMail,
@@ -60,16 +59,6 @@ export default function Hero() {
               Voir mes projets
               <IconArrowRight size={16} />
             </button>
-
-            <a
-              href={site.cvUrl}
-              className={styles.secondary}
-              target="_blank"
-              rel="noreferrer"
-            >
-              <IconFile size={16} />
-              Mon CV
-            </a>
           </div>
 
           <ul className={styles.socials} style={step(5)}>
