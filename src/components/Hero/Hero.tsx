@@ -58,6 +58,15 @@ export default function Hero() {
               Voir mes projets
               <IconArrowRight size={16} />
             </button>
+
+            <button
+              type="button"
+              className={styles.secondary}
+              onClick={() => scrollToSection("contact")}
+            >
+              <IconMail size={16} />
+              Me contacter
+            </button>
           </div>
 
           <ul className={styles.socials} style={step(5)}>
