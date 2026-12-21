@@ -48,15 +48,16 @@ export default function About() {
           </p>
           <p>
             J'ai suivi la formation{" "}
-            <strong>Intégrateur Web d'OpenClassrooms</strong> que j'ai terminé avec succès.
-            En un peu plus d'un an, j'ai travaillé sur des projets
-            concrets en React, Redux Toolkit, Node.js et gestion de projet
-            technique — construits de A à Z, en totale autonomie.
+            <strong>Intégrateur Web d'OpenClassrooms</strong>, terminée en
+            septembre 2026 : des projets concrets en React, Redux Toolkit et
+            Node.js, construits de A à Z en autonomie.
           </p>
           <p>
-            Mon background print m'a appris la rigueur, le souci du détail et la
-            culture du rendu soigné — des qualités que j'applique aujourd'hui à
-            chaque ligne de code.
+            Aujourd'hui je travaille aussi en <strong>freelance</strong>, et je
+            me spécialise sur ce qui relie mes deux métiers : les design
+            systems, du design au code. J'utilise Claude Code au quotidien pour
+            aller plus vite, mais les choix de design et la relecture restent
+            les miens.
           </p>
 
           <dl className={styles.stats} ref={ref}>

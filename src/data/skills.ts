@@ -19,6 +19,6 @@ export const skills: SkillCategory[] = [
   {
     id: 4,
     title: 'Design systems',
-    skills: ['Design tokens (DTCG)', 'Style Dictionary', 'Thèmes clair / sombre', "Tokens lisibles par l'IA", 'CI GitHub Actions', 'Figma']
+    skills: ['Design tokens (DTCG)', 'Style Dictionary', 'Thèmes clair / sombre', "Tokens lisibles par l'IA", 'Claude Code', 'CI GitHub Actions', 'Figma']
   }
 ]
