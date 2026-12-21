@@ -8,7 +8,6 @@ export const site = {
   role: "Développeur front-end junior",
   email: "gabrieltoledano19@gmail.com",
   location: "Paris, France",
-  cvUrl: "/cv_gabriel_dev-web-front.pdf",
   github: "https://github.com/gabtoledano",
   linkedin: "https://linkedin.com/in/gabrieltoledano",
 } as const;

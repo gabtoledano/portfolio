@@ -145,11 +145,10 @@ export default function Contact() {
       <div className={styles.content}>
         <div className={styles.left}>
           <p className={styles.intro}>
-            Je suis actuellement à la recherche de ma première expérience
-            professionnelle en tant que développeur <strong>front-end</strong>.
-            Mon profil hybride graphiste / développeur m'attire particulièrement
-            vers des équipes qui valorisent autant le soin du rendu visuel que
-            la qualité du code. N'hésitez pas à me contacter !
+            Je cherche un poste de <strong>développeur front-end</strong> ou de
+            designer en CDI à Paris, dans une équipe qui soigne autant le rendu
+            que le code. Je prends aussi des{" "}
+            <strong>missions freelance</strong> : sites vitrines et audits.
           </p>
 
           <ul className={styles.infos}>

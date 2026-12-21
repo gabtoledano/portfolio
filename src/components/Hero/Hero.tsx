@@ -6,7 +6,6 @@ import CodeWindow from "@/components/ui/CodeWindow";
 import {
   IconArrowDown,
   IconArrowRight,
-  IconFile,
   IconGithub,
   IconLinkedin,
   IconMail,
@@ -25,13 +24,12 @@ const step = (index: number) => ({ "--step": index }) as CSSProperties;
 export default function Hero() {
   return (
     <section className={styles.hero} aria-label="Présentation">
-      <div className={styles.aura} aria-hidden="true" />
 
       <div className={styles.inner}>
         <div className={styles.content}>
           <p className={styles.badge} style={step(0)}>
             <span className={styles.pulse} aria-hidden="true" />
-            Disponible pour des opportunités
+            Disponible en CDI et en freelance
           </p>
 
           <h1 className={styles.title} style={step(1)}>
@@ -40,17 +38,15 @@ export default function Hero() {
           </h1>
 
           <p className={styles.subtitle} style={step(2)}>
-            Développeur front-end <strong>junior</strong>
-            <span className={styles.separator} aria-hidden="true">
-              /
-            </span>
-            ex-graphiste
+            Développeur front-end <strong>&amp; designer</strong>
           </p>
 
           <p className={styles.description} style={step(3)}>
-            Reconverti du print au code, je construis des interfaces React
-            soignées avec le même souci du détail qu'en imprimerie — mais avec
-            la liberté d'itérer.
+            Je fais le lien entre la maquette et le code. Cinq ans de
+            graphisme, puis React et TypeScript : je construis des interfaces
+            soignées et les design systems qui les gardent cohérentes. Je
+            travaille avec des agents IA comme Claude Code, et je conçois les
+            règles qui les empêchent de casser une interface.
           </p>
 
           <div className={styles.actions} style={step(4)}>
@@ -63,15 +59,14 @@ export default function Hero() {
               <IconArrowRight size={16} />
             </button>
 
-            <a
-              href={site.cvUrl}
+            <button
+              type="button"
               className={styles.secondary}
-              target="_blank"
-              rel="noreferrer"
+              onClick={() => scrollToSection("contact")}
             >
-              <IconFile size={16} />
-              Mon CV
-            </a>
+              <IconMail size={16} />
+              Me contacter
+            </button>
           </div>
 
           <ul className={styles.socials} style={step(5)}>

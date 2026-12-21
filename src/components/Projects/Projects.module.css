@@ -6,53 +6,6 @@
   color: var(--color-text);
 }
 
-.toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 1rem;
-}
-
-.filter {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.45rem 0.9rem;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-full);
-  background: transparent;
-  color: var(--color-text-muted);
-  font-size: var(--text-sm);
-  cursor: pointer;
-  transition:
-    color var(--transition),
-    border-color var(--transition),
-    background var(--transition);
-}
-
-.filter:hover {
-  color: var(--color-text);
-  border-color: var(--color-border-strong);
-}
-
-.filter[aria-pressed="true"] {
-  color: var(--color-on-primary);
-  background: var(--color-primary);
-  border-color: var(--color-primary);
-}
-
-.count {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  opacity: 0.7;
-}
-
-.status {
-  font-size: var(--text-sm);
-  color: var(--color-text-subtle);
-  margin-bottom: 1.75rem;
-}
-
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
